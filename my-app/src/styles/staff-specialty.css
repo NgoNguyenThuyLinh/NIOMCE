@@ -1,0 +1,123 @@
+.staff-addModal .portal-specialtyPicker,
+.staff-detailModal .portal-specialtyPicker {
+  margin-top: 8px;
+  padding: 0;
+}
+
+.staff-addModal .portal-specialtyPickerMeta,
+.staff-detailModal .portal-specialtyPickerMeta {
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e1c9b6;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.staff-addModal .portal-specialtyGrid,
+.staff-detailModal .portal-specialtyGrid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.staff-addModal .portal-specialtyGrid::-webkit-scrollbar,
+.staff-detailModal .portal-specialtyGrid::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.staff-addModal .portal-specialtyGrid::-webkit-scrollbar-thumb,
+.staff-detailModal .portal-specialtyGrid::-webkit-scrollbar-thumb {
+  background: #b99466;
+  border-radius: 8px;
+}
+
+.staff-addModal .portal-specialtyGrid::-webkit-scrollbar-track,
+.staff-detailModal .portal-specialtyGrid::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.staff-addModal .portal-specialtyChip,
+.staff-detailModal .portal-specialtyChip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 14px;
+  border: 1px solid #dcc7aa;
+  border-radius: 100px;
+  color: #f3e6d8;
+  background: rgba(54, 36, 2, 0.501);
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.staff-addModal .portal-specialtyChip:hover,
+.staff-detailModal .portal-specialtyChip:hover {
+  border-color: #ff7b00;
+  background: rgba(255, 123, 0, 0.15);
+  color: #ff7b00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 123, 0, 0.25);
+}
+
+.staff-addModal .portal-specialtyChip.is-selected,
+.staff-detailModal .portal-specialtyChip.is-selected {
+  border-color: #ff7b00;
+  background: linear-gradient(145deg, #ff7b00 0%, #ffb347 100%);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(255, 123, 0, 0.3);
+}
+
+.staff-addModal .portal-specialtyChip span,
+.staff-detailModal .portal-specialtyChip span {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.staff-addModal .portal-specialtyChip input,
+.staff-detailModal .portal-specialtyChip input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.staff-detailSpecialty.is-readonly .portal-specialtyChip {
+  pointer-events: none;
+  opacity: 1;
+  border-style: solid;
+  border-color: #d9bf98;
+  background: rgba(64, 41, 8, 0.78);
+  color: #f4e8d8;
+}
+
+.staff-detailSpecialty.is-readonly .portal-specialtyChip.is-selected {
+  background: linear-gradient(145deg, #b98a58 0%, #d0a371 100%);
+  color: #fffaf4;
+  border: 1px solid #e7c79c;
+  opacity: 1;
+  pointer-events: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+.staff-detailSpecialty .portal-specialtyGrid {
+  gap: 6px;
+}
+
+.staff-detailSpecialty .portal-specialtyChip {
+  min-height: 32px;
+}
+.staff-detailSpecialty .portal-specialtyChip span {
+  font-size: 12px;
+  font-weight: 400;
+}

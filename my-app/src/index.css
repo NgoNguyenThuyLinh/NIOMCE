@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800;900&display=swap');
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+@import "./styles/layout.css";
+@import "./styles/sidebar.css";
+@import "./styles/header.css";
+@import "./styles/components.css";
+@import "./styles/card.css";
+@import "./styles/button.css";
+@import "./styles/grid.css";
+@import "./styles/dashboard.css";
+@import "./styles/appointments.css";
+@import "./styles/schedule.css";
+@import "./styles/staff.css";
+@import "./styles/service.css";
+@import "./styles/inventory.css";
+@import "./styles/customers.css";
+@import "./styles/report.css";
+@import "./styles/settings.css";
+@import "./styles/chat.css";
+@import "./styles/responsive.css";
+@import "./styles/theme-gold.css";
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: url('/bg.gif') center/cover no-repeat fixed;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font-family: inherit;
+}

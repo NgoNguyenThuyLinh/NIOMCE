@@ -1,0 +1,625 @@
+/* ===== SETTINGS PAGE (SCOPED) ===== */
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== COMMISSION TIER BUTTONS ===== */
+.settings-page .portal-tierDeleteBtn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ffcdd2;
+  background: #fee;
+  color: #d32f2f;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.settings-page .portal-tierDeleteBtn:hover:not(:disabled) {
+  background: #ffcdd2;
+  border-color: #ff9999;
+}
+
+.settings-page .portal-tierDeleteBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.settings-page .portal-tierAddBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid rgba(24, 144, 255, 0.3);
+  background: rgba(24, 144, 255, 0.1);
+  color: #1890ff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.settings-page .portal-tierAddBtn:hover {
+  border-color: #1890ff;
+  background: rgba(24, 144, 255, 0.15);
+  color: #0050b3;
+}
+
+.settings-page .portal-tierAddBtn:active {
+  background: rgba(24, 144, 255, 0.2);
+}
+
+/* ===== TABS ===== */
+.settings-page .portal-settingsTabs {
+  margin-bottom: 10px;
+}
+
+/* reuse seg nhưng scope lại */
+.settings-page .portal-seg {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.settings-page .portal-segBtn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.settings-page .portal-segBtn.active {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 22px;
+  border-radius: 999px;
+
+  /* lớp kính nhiều tầng */
+  background: linear-gradient(
+    195deg,
+    rgba(75, 66, 46, 0.816),
+    rgba(80, 35, 3, 0.13)
+  );
+
+
+  border: 1px solid rgba(255, 235, 153, 0);
+
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.2),
+    0 10px 30px rgba(0, 0, 0, 0.35);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== CARD ===== */
+.settings-page .portal-settingsCard {
+  padding: 20px;
+}
+
+/* ===== SECTION TITLE ===== */
+.settings-page .portal-settingsSectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.settings-page .portal-settingsSectionIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-page .portal-settingsSectionText {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ===== FORM ===== */
+.settings-page .portal-formGrid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.settings-page .portal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.settings-page .portal-fieldFull {
+  grid-column: span 2;
+}
+
+.settings-page .portal-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-page .portal-input,
+.settings-page .portal-select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  outline: none;
+  color: #000;
+  font-family: inherit;
+}
+
+.settings-page .portal-input::placeholder,
+.settings-page .portal-select::placeholder {
+  color: #666;
+  opacity: 0.8;
+}
+
+.settings-page .portal-select option {
+  color: #000;
+  background: white;
+  padding: 4px;
+}
+
+.settings-page .portal-textarea {
+  min-height: 96px;
+  resize: vertical;
+  color: #000;
+}
+
+.settings-page .portal-textarea::placeholder {
+  color: #666;
+  opacity: 0.8;
+}
+
+.settings-page .portal-inputWithIcon {
+  position: relative;
+}
+
+.settings-page .portal-inputIcon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.6;
+}
+
+/* ===== PROFILE ===== */
+.settings-page .portal-profileTop {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.settings-page .portal-profileAvatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  overflow: hidden;
+}
+
+.settings-page .portal-profileUpload {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.settings-page .portal-profileHint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ===== DIVIDER ===== */
+.settings-page .portal-settingsDivider {
+  height: 1px;
+  background: var(--border);
+  margin: 16px 0;
+}
+
+/* ===== SETTINGS LIST ===== */
+.settings-page .portal-settingsList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.settings-page .portal-settingsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.settings-page .portal-settingsRowNoBorder {
+  border-bottom: none;
+}
+
+.settings-page .portal-settingsRowTitle {
+  font-weight: 600;
+}
+
+.settings-page .portal-settingsRowSub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Weekday schedule block: keep existing palette, improve readability/contrast */
+.settings-page .portal-settingsWeekdayHeader {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.settings-page .portal-settingsWeekdayHint {
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #646b78;
+}
+
+.settings-page .portal-settingsWeekdayList {
+  gap: 10px;
+}
+
+.settings-page .portal-settingsWeekdayRow {
+  padding: 10px 12px;
+  border: 1px solid #cab690;
+  border-radius: 10px;
+  background: #fcf5e9;
+}
+
+.settings-page .portal-settingsWeekdayRow .portal-settingsRowTitle {
+  color: #493a25;
+}
+
+.settings-page .portal-settingsWeekdayTimeRange {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.settings-page .portal-settingsWeekdayInput {
+  width: 130px;
+  border-color: #c7b38e;
+  background: #fff9ea;
+  color: #000;
+}
+
+.settings-page .portal-settingsWeekdayInput::placeholder {
+  color: #666;
+  opacity: 0.8;
+}
+
+.settings-page .portal-settingsWeekdayInput:focus {
+  border-color: #8b6f37;
+  box-shadow: 0 0 0 2px rgba(139, 111, 55, 0.2);
+}
+
+.settings-page .portal-settingsWeekdaySeparator {
+  color: #5f4a30;
+  font-weight: 700;
+}
+
+/* ===== SWITCH ===== */
+.settings-page .portal-switch {
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--border);
+  position: relative;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.settings-page .portal-switch.on {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 22px;
+  border-radius: 999px;
+
+  /* lớp kính nhiều tầng */
+  background: linear-gradient(
+    195deg,
+    rgba(75, 66, 46, 0.816),
+    rgba(80, 35, 3, 0.13)
+  );
+
+  -webkit-backdrop-filter: blur(14px) saturate(220%);
+  backdrop-filter: blur(14px) saturate(220%);
+
+  border: 1px solid rgba(255, 235, 153, 0);
+
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.2),
+    0 10px 30px rgba(0, 0, 0, 0.35);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.settings-page .portal-switchKnob {
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: all 0.25s ease;
+}
+
+.settings-page .portal-switch.on .portal-switchKnob {
+  left: 23px;
+}
+
+/* ===== ACTIONS ===== */
+.settings-page .portal-formActions {
+  margin-top: 16px;
+}
+
+.settings-page .portal-settingsActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* ===== BUTTON ===== */
+.settings-page .portal-primaryBtnCompact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 22px;
+  border-radius: 999px;
+
+  /* lớp kính nhiều tầng */
+  background: linear-gradient(
+    195deg,
+    rgba(75, 66, 46, 0.816),
+    rgba(80, 35, 3, 0.13)
+  );
+
+  -webkit-backdrop-filter: blur(14px) saturate(220%);
+  backdrop-filter: blur(14px) saturate(220%);
+
+  border: 1px solid rgba(255, 235, 153, 0);
+
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.2),
+    0 10px 30px rgba(0, 0, 0, 0.35);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .settings-page .portal-formGrid2 {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-page .portal-fieldFull {
+    grid-column: span 1;
+  }
+
+  .settings-page .portal-profileTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .settings-page .portal-settingsWeekdayRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .settings-page .portal-settingsWeekdayInput {
+    width: 120px;
+  }
+}
+
+/* ===== INPUT ERROR STATE ===== */
+.settings-page .portal-input-error,
+.settings-page .portal-input-error:focus {
+  border-color: #d32f2f;
+  background-color: rgba(211, 47, 47, 0.05);
+  box-shadow: 0 0 0 2px rgba(211, 47, 47, 0.1);
+}
+
+.settings-page .portal-fieldError {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+.settings-page .portal-fieldHint {
+  color: #666;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* ===== PROMOTION ITEM ===== */
+.settings-page .portal-promotionItem {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
+.settings-page .portal-promotionItemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.settings-page .portal-promotionRemoveBtn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ffcdd2;
+  background: #fee;
+  color: #d32f2f;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.settings-page .portal-promotionRemoveBtn:hover {
+  background: #ffcdd2;
+}
+
+/* ===== OUTLINE BUTTON ===== */
+.settings-page .portal-outlineBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.settings-page .portal-outlineBtn:hover {
+  border-color: #8b6f37;
+  background: rgba(139, 111, 55, 0.05);
+  color: #4f3a16;
+}
+
+.settings-page .portal-outlineBtn:active {
+  background: rgba(139, 111, 55, 0.1);
+}
+
+/* ===== WORKING HOURS GRID ===== */
+.settings-page .portal-workingHoursGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 14px;
+  background: linear-gradient(
+    135deg,
+    rgba(139, 111, 55, 0.03) 0%,
+    rgba(243, 229, 189, 0.05) 100%
+  );
+  border: 1px solid rgba(139, 111, 55, 0.1);
+  border-radius: 12px;
+}
+
+.settings-page .portal-workingHoursGrid .portal-field {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-page .portal-workingHoursGrid .portal-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #4f3a16;
+  font-weight: 700;
+}
+
+.settings-page .portal-workingHoursGrid .portal-input {
+  width: 100%;
+  padding: 14px 12px;
+  font-size: 15px;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid rgba(139, 111, 55, 0.15);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.settings-page .portal-workingHoursGrid .portal-input:hover {
+  border-color: rgba(139, 111, 55, 0.3);
+  background: white;
+}
+
+.settings-page .portal-workingHoursGrid .portal-input:focus {
+  border-color: #8b6f37;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(139, 111, 55, 0.15);
+}
+
+.settings-page .portal-workingHoursGrid .portal-inputWithIcon {
+  position: relative;
+  display: flex;
+}
+
+/* Show icon ONLY on first item (Opening Time and Break Start) */
+.settings-page .portal-workingHoursGrid > :nth-child(1) .portal-inputIcon {
+  color: #8b6f37 !important;
+  opacity: 0.7 !important;
+  right: 12px !important;
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* Hide ALL icons in grid */
+.settings-page .portal-workingHoursGrid .portal-inputIcon {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+@media (max-width: 768px) {
+  .settings-page .portal-workingHoursGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
